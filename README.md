@@ -33,7 +33,3 @@ Todo lo tuyo vive en la carpeta `pack/`. Para juntarlo, arrastra tu carpeta `pac
 | `npm run verificar` | Formatea, revisa la marca (contraste, colores, fuentes), revisa tipos y compila |
 | `npm run build` | Genera la versión final en `dist/` |
 | `npm run preview` | Muestra la versión final de `dist/` |
-
-## Reglas del agente
-
-Las instrucciones que sigue Cline están en `.clinerules/`. No las borres. El registro de cada tarea queda en `CAMBIOS.md`.
